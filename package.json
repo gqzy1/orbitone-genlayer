@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=/orbitone-genlayer/"
+  },
+  "dependencies": {
+    "genlayer-js": "2.2.1",
+    "vite": "7.3.1",
+    "@fontsource/space-grotesk": "latest",
+    "@fontsource/ibm-plex-mono": "latest",
+    "@fontsource/syne": "latest"
+  }
+}

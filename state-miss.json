@@ -1,0 +1,28 @@
+{
+  "bounds": [
+    [
+      404919300000,
+      404921900000,
+      404924500000
+    ],
+    [
+      610097800000,
+      610101300000,
+      610104800000
+    ]
+  ],
+  "bps": 20,
+  "host": "TRAPPIST-1",
+  "ratio": [
+    3,
+    2
+  ],
+  "resolver": "0xf6c4e6c45a3e8a7996f0e51e9b743e4222a4abd2",
+  "scale": 100000000000,
+  "status": "OUTSIDE",
+  "targets": [
+    "TRAPPIST-1 d",
+    "TRAPPIST-1 e"
+  ],
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select%20pl_name%2Cpl_orbper%2Cpl_orbpererr1%2Cpl_orbpererr2%20from%20pscomppars%20where%20hostname%3D%27TRAPPIST-1%27%20order%20by%20pl_orbper&format=json"
+}

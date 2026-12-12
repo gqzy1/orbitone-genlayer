@@ -1,0 +1,6 @@
+{
+ "first":{"functionName":"inscribe","args":["Lyra01","TRAPPIST-1","d","e",3,2,100]},
+ "pass":{"functionName":"resolve","args":["Lyra01","SELF"]},
+ "second":{"functionName":"inscribe","args":["Lyra02","TRAPPIST-1","d","e",3,2,20]},
+ "miss":{"functionName":"resolve","args":["Lyra02","SELF"]}
+}

@@ -1,0 +1,28 @@
+{
+  "bounds": [
+    [
+      2268360000000,
+      2268450000000,
+      2268540000000
+    ],
+    [
+      3199840000000,
+      3199960000000,
+      3200040000000
+    ]
+  ],
+  "bps": 76,
+  "host": "Kepler-11",
+  "ratio": [
+    7,
+    5
+  ],
+  "resolver": "0x21b3025e1c71ee8481471ae597438d1e1940083a",
+  "scale": 100000000000,
+  "status": "UNCERTAIN",
+  "targets": [
+    "Kepler-11 d",
+    "Kepler-11 e"
+  ],
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select%20pl_name%2Cpl_orbper%2Cpl_orbpererr1%2Cpl_orbpererr2%20from%20pscomppars%20where%20hostname%3D%27Kepler-11%27%20order%20by%20pl_orbper&format=json"
+}

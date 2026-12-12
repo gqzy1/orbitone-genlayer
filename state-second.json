@@ -1,0 +1,13 @@
+{
+  "bps": 20,
+  "host": "TRAPPIST-1",
+  "ratio": [
+    3,
+    2
+  ],
+  "status": "LOCKED",
+  "targets": [
+    "TRAPPIST-1 d",
+    "TRAPPIST-1 e"
+  ]
+}
